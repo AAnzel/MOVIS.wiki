@@ -1,5 +1,6 @@
 ![movis_logo](./images/movis_logo_transparent.png)
-Welcome to the MOVIS wiki!
+
+## Welcome to the MOVIS wiki!
 
 # MOVIS
 
