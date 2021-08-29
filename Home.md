@@ -22,6 +22,8 @@ link placeholder
 
 ---
 
+## Short introduction
+
 Time-series multi-omics data sets are becoming more accessible and available than ever before. Besides this, the big increase in computational power in recent years allows researchers to work with those big data sets in a much more streamlined manner than before. However, today's tools do not properly capture the real power of multi-modalities of those data sets is not properly captured by today's tools.
 
 In order to pinpoint anomalies and patterns in time-series multi-omic data sets, researchers often rely on collaborations with other experts and many complex software solutions. To enable easier manipulation and capture of the real power of time-series multi-omic data sets, we developed a web-based tool *'MOVIS'*.
