@@ -1,4 +1,4 @@
-![movis_logo](./images/movis_logo_transparent.png)
+![movis_logo](./Images/movis_logo_banner.png)
 
 ## Welcome to the MOVIS wiki!
 
